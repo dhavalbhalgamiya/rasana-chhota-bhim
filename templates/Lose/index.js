@@ -1,0 +1,1 @@
+export {default as Lose } from './Lose'

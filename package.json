@@ -1,0 +1,26 @@
+{
+  "name": "rasna-chhota-bheem",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^1.7.1",
+    "axios": "^0.25.0",
+    "iron-session": "^6.0.5",
+    "next": "12.0.7",
+    "react": "17.0.2",
+    "react-datepicker": "^4.6.0",
+    "react-dom": "17.0.2",
+    "react-phone-input-2": "^2.14.0",
+    "react-redux": "^7.2.6",
+    "swr": "^1.1.2"
+  },
+  "devDependencies": {
+    "eslint": "8.6.0",
+    "eslint-config-next": "12.0.7"
+  }
+}

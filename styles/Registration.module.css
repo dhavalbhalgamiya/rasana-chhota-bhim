@@ -1,0 +1,394 @@
+.wrapper1 {
+  background-image: url("../public/language1.png");
+  height: 250px;
+  background-position: top 0;
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: cover;
+  margin-bottom: 0px;
+  background-position: center;
+  z-index: 1;
+  position: relative;
+}
+.wrapper2 {
+  height: calc(100% - 250px);
+  height: -webkit-calc(100% - 250px);
+  height: -moz-calc(100% - 250px);
+  padding: 0 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.logo {
+  position: absolute;
+  bottom: -15px;
+  text-align: center;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.main_wrapper {
+  background-image: url("../public/language-2.png");
+  height: 100vh;
+  min-height: 100vh;
+  height: -webkit-fill-available;
+  background-repeat: no-repeat;
+  width: 100%;
+  background-size: cover;
+}
+.languageselectot_title {
+  width: 425px;
+  position: relative;
+  margin: 0 auto;
+}
+.title_wrapper {
+  position: absolute;
+  width: 100%;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 1px;
+  text-align: center;
+}
+.title_wrapper h1 {
+  color: #870033;
+  font-size: 32px;
+}
+
+.calender_input {
+  display: flex;
+}
+
+.calender_icon_wrapper {
+  width: 50px;
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 22px;
+  margin-right: 15px;
+}
+.calender_input_inner_wrapper {
+  width: calc(100% - 75px);
+  width: -webkit-calc(100% - 75px);
+  width: -moz-calc(100% - 75px);
+  height: 45px;
+  display: inline-flex;
+}
+
+/*radio button css started*/
+/*radio button design start*/
+
+.card_input_element {
+  display: none;
+}
+.card_input {
+  margin: 0px;
+  padding: 0px;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  justify-content: space-between;
+}
+
+.card_input:hover {
+  cursor: pointer;
+}
+.custom_radio_btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  opacity: 0;
+  /* display: none; */
+}
+
+.card_input_element:checked + .card_input .custom_radio_btn {
+  opacity: 1;
+}
+.text_bl_male img {
+  width: 49px !important;
+  height: 49px !important;
+}
+/*radio button design end*/
+
+.terms_checkbox_wrapper .card_input {
+  margin: 0px;
+  padding: 0px;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  justify-content: space-between;
+}
+
+.terms_checkbox_wrapper .card_input:hover {
+  cursor: pointer;
+}
+.terms_checkbox_wrapper .custom_radio {
+  /* display: none; */
+  position: relative;
+  opacity: 1;
+  position: relative;
+  opacity: 1;
+  top: 0;
+  right: 0;
+  margin-right: 15px;
+}
+
+.terms_checkbox_wrapper
+  .card_input_element:checked
+  + .card_input
+  .custom_radio {
+  opacity: 1;
+}
+
+.terms_checkbox_wrapper h2 {
+  font-size: 24px;
+}
+
+.mb_select {
+  width: 77px;
+  margin-right: 15px;
+}
+.mobile_input_wrapper {
+  width: calc(100% - 82px);
+  width: -webkit-calc(100% - 82px);
+  width: -moz-calc(100% - 82px);
+  position: relative;
+}
+.mobile_input_wrapper input {
+  padding-right: 60px;
+}
+.mobile_ic {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 10px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+.mobile_ic svg {
+  width: 25px;
+  height: 25px;
+}
+.flagselect {
+  width: 100%;
+  height: 45px;
+  outline: none !important;
+  background: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  justify-content: space-between;
+}
+.flagmenu {
+  position: absolute;
+  bottom: 10px;
+}
+/*mobile number flag menu*/
+@media only screen and (min-width: 991px) {
+  .main_wrapper {
+    width: 100%;
+    background-size: cover;
+    min-height: 100vh;
+    height: 100%;
+    padding-bottom: 15px;
+  }
+  .wrapper1 {
+    height: 350px;
+  }
+  .wrapper2 {
+    height: calc(100% - 350px);
+    height: -webkit-calc(100% - 350px);
+    height: -moz-calc(100% - 350px);
+    padding: 0 50px;
+  }
+}
+
+@media only screen and (min-width: 769px) {
+  .main_wrapper {
+    width: 100%;
+    background-size: cover;
+    min-height: 100vh;
+    height: 100%;
+    padding-bottom: 15px;
+  }
+  .wrapper1 {
+    /* height: 350px; */
+    background-position: bottom;
+    background-size: 100%;
+  }
+  .wrapper2 {
+    /* height: calc(100% - 350px); */
+    padding: 0 50px;
+  }
+  .languageselectot_title {
+    width: 700px;
+    text-align: center;
+  }
+  .languageselectot_title img {
+    width: 600px !important;
+  }
+  .title_wrapper h1 {
+    color: #870033;
+    font-size: 40px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .wrapper1 {
+    background-image: url("../public/language1.png");
+    height: 165px;
+    background-position: bottom;
+    z-index: 1;
+  }
+  .wrapper2 {
+    height: calc(100% - 165px);
+    height: -webkit-calc(100% - 165px);
+    height: -moz-calc(100% - 165px);
+    padding: 0 50px;
+    margin-top: -25px;
+  }
+  .logo {
+    position: absolute;
+    bottom: -15px;
+    text-align: center;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .main_wrapper {
+    height: 100vh;
+  }
+  .languageselectot_title {
+    width: 390px;
+    position: relative;
+    margin: 0 auto;
+    height: 119px;
+  }
+  .wrapper2 .submit_btn {
+    margin-top: 10px;
+  }
+  .main_wrapper .wrapper2 .form-wrapper .form-group {
+    margin-bottom: 15px !important;
+  }
+  .title_wrapper {
+    width: 100%;
+    top: 58%;
+  }
+}
+@media only screen and (max-width: 767px) and (max-height: 550px) {
+  .main_wrapper {
+    height: 1024px;
+    width: 100%;
+    background-size: cover;
+  }
+  .terms_checkbox_wrapper h2 {
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 574px) {
+  .languageselectot_title {
+    width: 300px;
+    position: relative;
+    height: 90px;
+  }
+  .title_wrapper h1 {
+    color: #870033;
+    font-size: 20px;
+  }
+  .language_list button {
+    font-size: 18px;
+    width: 150px;
+  }
+  .continue {
+    width: 180px;
+  }
+  .arrow svg {
+    width: 10px;
+  }
+  .submit_btn {
+    margin-top: 15px;
+  }
+  .wrapper1 {
+    height: 175px;
+  }
+  .wrapper2 {
+    height: calc(100% - 175px);
+    padding: 0 15px;
+  }
+  .terms_checkbox_wrapper h2 {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .calender_icon_wrapper {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .calender_icon_wrapper svg {
+    width: 18px;
+    height: 18px;
+  }
+  .calender_input_inner_wrapper {
+    width: calc(100% - 45px);
+    width: -webkit-calc(100% - 45px);
+    width: -moz-calc(100% - 45px);
+    height: 35px;
+    display: inline-flex;
+  }
+  .custom_radio_btn {
+    top: 0px;
+    right: -2px;
+  }
+  .text_bl img {
+    width: 35px !important;
+    height: 35px !important;
+    min-width: 35px;
+    min-height: 35px !important;
+  }
+  .custom_radio_btn svg {
+    width: 15px;
+    height: 15px;
+  }
+  .terms_checkbox_wrapper .custom_radio svg {
+    width: 30px;
+    height: 30px;
+  }
+  .terms_checkbox_wrapper {
+    margin-top: 15px;
+  }
+}
+
+@media only screen and (max-width: 374px) {
+  .languageselectot_title {
+    width: 220px;
+    margin-top: 15px;
+  }
+  .languageselectot_title h1 {
+    color: #870033;
+    font-size: 16px;
+  }
+  .wrapper1 {
+    height: 125px;
+  }
+  .wrapper2 {
+    height: calc(100% - 125px);
+    height: -webkit-calc(100% - 125px);
+    height: -moz-calc(100% - 125px);
+  }
+  .terms_checkbox_wrapper h2 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .title_wrapper {
+    top: 35%;
+  }
+}
